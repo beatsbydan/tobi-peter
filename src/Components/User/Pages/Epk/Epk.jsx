@@ -42,6 +42,12 @@ const collaborations = [
     ),
   },
   {
+    name: 'VISA',
+    src: cloudinaryTransform(
+      'https://res.cloudinary.com/dlgzlrzfh/image/upload/v1798620670/Visa_Brandmark_Blue_RGB_2021_bj1pab.png',
+    ),
+  },
+  {
     name: 'XP',
     src: cloudinaryTransform(
       'https://res.cloudinary.com/dlgzlrzfh/image/upload/v1784421424/xp_mgl9vc.jpg',
@@ -367,10 +373,10 @@ const Epk = () => {
             <li className="relative flex items-start gap-[0.8rem]">
               <BulletPoint />
               <p className="pl-[15px] leading-[2.5em] text-muted text-justify">
-                LOG RIDDIMS, SUMMER WAVS VOL. 1 & 2 PEAKED AT NUMBER 2 ON APPLE MUSIC DANCE CHART
+                Chart-Topping Projects
               </p>
             </li>
-            <li className="relative flex items-start gap-[0.8rem]">
+            {/* <li className="relative flex items-start gap-[0.8rem]">
               <BulletPoint />
               <p className="pl-[15px] leading-[2.5em] text-muted text-justify">
                 PERFORMED ON THE SAME STAGE AS{' '}
@@ -379,7 +385,7 @@ const Epk = () => {
                   AYRA STARR, LOJAY, VICTONY, TENI.
                 </span>
               </p>
-            </li>
+            </li> */}
             <li className="relative flex items-start gap-[0.8rem]">
               <BulletPoint />
               <p className="pl-[15px] leading-[2.5em] text-muted text-justify">
