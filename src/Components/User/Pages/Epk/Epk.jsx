@@ -373,7 +373,7 @@ const Epk = () => {
             <li className="relative flex items-start gap-[0.8rem]">
               <BulletPoint />
               <p className="pl-[15px] leading-[2.5em] text-muted text-justify">
-                Chart-Topping Projects
+                CHART-TOPPING PROJECTS
               </p>
             </li>
             {/* <li className="relative flex items-start gap-[0.8rem]">
